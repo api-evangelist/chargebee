@@ -72,16 +72,110 @@ Chargebee is a subscription billing and revenue management platform that enables
 
 Everything profiled for Chargebee is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chargebee/](https://apis.io/providers/chargebee/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (102)
 
 - [Chargebee Customers API](https://apis.io/apis/chargebee/chargebee-customers-api/) — The Customers API from Chargebee — 2 operation(s) for customers.
 - [Chargebee Invoices API](https://apis.io/apis/chargebee/chargebee-invoices-api/) — The Invoices API from Chargebee — 2 operation(s) for invoices.
 - [Chargebee Items API](https://apis.io/apis/chargebee/chargebee-items-api/) — The Items API from Chargebee — 1 operation(s) for items.
 - [Chargebee Orders API](https://apis.io/apis/chargebee/chargebee-orders-api/) — The Orders API from Chargebee — 1 operation(s) for orders.
-- [Chargebee Payments API](https://apis.io/apis/chargebee/chargebee-payments-api/) — The Payments API from Chargebee — 1 operation(s) for payments.
 - [Chargebee Plans API](https://apis.io/apis/chargebee/chargebee-plans-api/) — The Plans API from Chargebee — 1 operation(s) for plans.
 - [Chargebee Quotes API](https://apis.io/apis/chargebee/chargebee-quotes-api/) — The Quotes API from Chargebee — 1 operation(s) for quotes.
 - [Chargebee Subscriptions API](https://apis.io/apis/chargebee/chargebee-subscriptions-api/) — The Subscriptions API from Chargebee — 2 operation(s) for subscriptions.
+- [Chargebee Additional Billing Logiqs API](https://apis.io/apis/chargebee/chargebee-additional-billing-logiqs-api/) — The Additional Billing Logiqs API from Chargebee — 1 operation(s) for additional billing logiqs.
+- [Chargebee Addresses API](https://apis.io/apis/chargebee/chargebee-addresses-api/) — The Addresses API from Chargebee — 1 operation(s) for addresses.
+- [Chargebee Alerts API](https://apis.io/apis/chargebee/chargebee-alerts-api/) — The Alerts API from Chargebee — 4 operation(s) for alerts.
+- [Chargebee Attached Items API](https://apis.io/apis/chargebee/chargebee-attached-items-api/) — The Attached Items API from Chargebee — 2 operation(s) for attached items.
+- [Chargebee Batch API](https://apis.io/apis/chargebee/chargebee-batch-api/) — The Batch API from Chargebee — 1 operation(s) for batch.
+- [Chargebee Brand Configurations API](https://apis.io/apis/chargebee/chargebee-brand-configurations-api/) — The Brand Configurations API from Chargebee — 1 operation(s) for brand configurations.
+- [Chargebee Business Entities API](https://apis.io/apis/chargebee/chargebee-business-entities-api/) — The Business Entities API from Chargebee — 1 operation(s) for business entities.
+- [Chargebee Business Profiles API](https://apis.io/apis/chargebee/chargebee-business-profiles-api/) — The Business Profiles API from Chargebee — 1 operation(s) for business profiles.
+- [Chargebee Business Rules API](https://apis.io/apis/chargebee/chargebee-business-rules-api/) — The Business Rules API from Chargebee — 9 operation(s) for business rules.
+- [Chargebee Business Rulesets API](https://apis.io/apis/chargebee/chargebee-business-rulesets-api/) — The Business Rulesets API from Chargebee — 8 operation(s) for business rulesets.
+- [Chargebee Cards API](https://apis.io/apis/chargebee/chargebee-cards-api/) — The Cards API from Chargebee — 1 operation(s) for cards.
+- [Chargebee Comments API](https://apis.io/apis/chargebee/chargebee-comments-api/) — The Comments API from Chargebee — 3 operation(s) for comments.
+- [Chargebee Configurations API](https://apis.io/apis/chargebee/chargebee-configurations-api/) — The Configurations API from Chargebee — 1 operation(s) for configurations.
+- [Chargebee Coupon Codes API](https://apis.io/apis/chargebee/chargebee-coupon-codes-api/) — The Coupon Codes API from Chargebee — 3 operation(s) for coupon codes.
+- [Chargebee Coupon Sets API](https://apis.io/apis/chargebee/chargebee-coupon-sets-api/) — The Coupon Sets API from Chargebee — 6 operation(s) for coupon sets.
+- [Chargebee Coupons API](https://apis.io/apis/chargebee/chargebee-coupons-api/) — The Coupons API from Chargebee — 7 operation(s) for coupons.
+- [Chargebee Credit Notes API](https://apis.io/apis/chargebee/chargebee-credit-notes-api/) — The Credit Notes API from Chargebee — 14 operation(s) for credit notes.
+- [Chargebee Credit Units API](https://apis.io/apis/chargebee/chargebee-credit-units-api/) — The Credit Units API from Chargebee — 4 operation(s) for credit units.
+- [Chargebee Csv Tax Rules API](https://apis.io/apis/chargebee/chargebee-csv-tax-rules-api/) — The Csv Tax Rules API from Chargebee — 1 operation(s) for csv tax rules.
+- [Chargebee Currencies API](https://apis.io/apis/chargebee/chargebee-currencies-api/) — The Currencies API from Chargebee — 5 operation(s) for currencies.
+- [Chargebee Differential Prices API](https://apis.io/apis/chargebee/chargebee-differential-prices-api/) — The Differential Prices API from Chargebee — 3 operation(s) for differential prices.
+- [Chargebee Disputes API](https://apis.io/apis/chargebee/chargebee-disputes-api/) — The Disputes API from Chargebee — 2 operation(s) for disputes.
+- [Chargebee Einvoices API](https://apis.io/apis/chargebee/chargebee-einvoices-api/) — The Einvoices API from Chargebee — 2 operation(s) for einvoices.
+- [Chargebee Entitlements API](https://apis.io/apis/chargebee/chargebee-entitlements-api/) — The Entitlements API from Chargebee — 1 operation(s) for entitlements.
+- [Chargebee Estimates API](https://apis.io/apis/chargebee/chargebee-estimates-api/) — The Estimates API from Chargebee — 9 operation(s) for estimates.
+- [Chargebee Events API](https://apis.io/apis/chargebee/chargebee-events-api/) — The Events API from Chargebee — 2 operation(s) for events.
+- [Chargebee Exports API](https://apis.io/apis/chargebee/chargebee-exports-api/) — The Exports API from Chargebee — 19 operation(s) for exports.
+- [Chargebee Features API](https://apis.io/apis/chargebee/chargebee-features-api/) — The Features API from Chargebee — 7 operation(s) for features.
+- [Chargebee Full Exports API](https://apis.io/apis/chargebee/chargebee-full-exports-api/) — The Full Exports API from Chargebee — 1 operation(s) for full exports.
+- [Chargebee Gifts API](https://apis.io/apis/chargebee/chargebee-gifts-api/) — The Gifts API from Chargebee — 6 operation(s) for gifts.
+- [Chargebee Grant Blocks API](https://apis.io/apis/chargebee/chargebee-grant-blocks-api/) — The Grant Blocks API from Chargebee — 1 operation(s) for grant blocks.
+- [Chargebee Hosted Pages API](https://apis.io/apis/chargebee/chargebee-hosted-pages-api/) — The Hosted Pages API from Chargebee — 22 operation(s) for hosted pages.
+- [Chargebee In App Subscriptions API](https://apis.io/apis/chargebee/chargebee-in-app-subscriptions-api/) — The In App Subscriptions API from Chargebee — 4 operation(s) for in app subscriptions.
+- [Chargebee Item Families API](https://apis.io/apis/chargebee/chargebee-item-families-api/) — The Item Families API from Chargebee — 3 operation(s) for item families.
+- [Chargebee Item Prices API](https://apis.io/apis/chargebee/chargebee-item-prices-api/) — The Item Prices API from Chargebee — 6 operation(s) for item prices.
+- [Chargebee Ledger Account Balances API](https://apis.io/apis/chargebee/chargebee-ledger-account-balances-api/) — The Ledger Account Balances API from Chargebee — 1 operation(s) for ledger account balances.
+- [Chargebee Ledger Operations API](https://apis.io/apis/chargebee/chargebee-ledger-operations-api/) — The Ledger Operations API from Chargebee — 7 operation(s) for ledger operations.
+- [Chargebee Metered Features API](https://apis.io/apis/chargebee/chargebee-metered-features-api/) — The Metered Features API from Chargebee — 4 operation(s) for metered features.
+- [Chargebee Meters API](https://apis.io/apis/chargebee/chargebee-meters-api/) — The Meters API from Chargebee — 1 operation(s) for meters.
+- [Chargebee Non Subscriptions API](https://apis.io/apis/chargebee/chargebee-non-subscriptions-api/) — The Non Subscriptions API from Chargebee — 1 operation(s) for non subscriptions.
+- [Chargebee Offer Events API](https://apis.io/apis/chargebee/chargebee-offer-events-api/) — The Offer Events API from Chargebee — 1 operation(s) for offer events.
+- [Chargebee Offer Fulfillments API](https://apis.io/apis/chargebee/chargebee-offer-fulfillments-api/) — The Offer Fulfillments API from Chargebee — 2 operation(s) for offer fulfillments.
+- [Chargebee Omnichannel One Time Orders API](https://apis.io/apis/chargebee/chargebee-omnichannel-one-time-orders-api/) — The Omnichannel One Time Orders API from Chargebee — 2 operation(s) for omnichannel one time orders.
+- [Chargebee Omnichannel Subscription Items API](https://apis.io/apis/chargebee/chargebee-omnichannel-subscription-items-api/) — The Omnichannel Subscription Items API from Chargebee — 1 operation(s) for omnichannel subscription items.
+- [Chargebee Omnichannel Subscriptions API](https://apis.io/apis/chargebee/chargebee-omnichannel-subscriptions-api/) — The Omnichannel Subscriptions API from Chargebee — 4 operation(s) for omnichannel subscriptions.
+- [Chargebee Payment Intents API](https://apis.io/apis/chargebee/chargebee-payment-intents-api/) — The Payment Intents API from Chargebee — 2 operation(s) for payment intents.
+- [Chargebee Payment Schedule Schemes API](https://apis.io/apis/chargebee/chargebee-payment-schedule-schemes-api/) — The Payment Schedule Schemes API from Chargebee — 3 operation(s) for payment schedule schemes.
+- [Chargebee Payment Schedules API](https://apis.io/apis/chargebee/chargebee-payment-schedules-api/) — The Payment Schedules API from Chargebee — 1 operation(s) for payment schedules.
+- [Chargebee Payment Sources API](https://apis.io/apis/chargebee/chargebee-payment-sources-api/) — The Payment Sources API from Chargebee — 18 operation(s) for payment sources.
+- [Chargebee Payment Vouchers API](https://apis.io/apis/chargebee/chargebee-payment-vouchers-api/) — The Payment Vouchers API from Chargebee — 2 operation(s) for payment vouchers.
+- [Chargebee Pc2 Migration Item Families API](https://apis.io/apis/chargebee/chargebee-pc2-migration-item-families-api/) — The Pc2 Migration Item Families API from Chargebee — 3 operation(s) for pc2 migration item families.
+- [Chargebee Pc2 Migration Item Prices API](https://apis.io/apis/chargebee/chargebee-pc2-migration-item-prices-api/) — The Pc2 Migration Item Prices API from Chargebee — 3 operation(s) for pc2 migration item prices.
+- [Chargebee Pc2 Migration Items API](https://apis.io/apis/chargebee/chargebee-pc2-migration-items-api/) — The Pc2 Migration Items API from Chargebee — 4 operation(s) for pc2 migration items.
+- [Chargebee Pc2 Migrations API](https://apis.io/apis/chargebee/chargebee-pc2-migrations-api/) — The Pc2 Migrations API from Chargebee — 4 operation(s) for pc2 migrations.
+- [Chargebee Personalized Offers API](https://apis.io/apis/chargebee/chargebee-personalized-offers-api/) — The Personalized Offers API from Chargebee — 1 operation(s) for personalized offers.
+- [Chargebee Portal Sessions API](https://apis.io/apis/chargebee/chargebee-portal-sessions-api/) — The Portal Sessions API from Chargebee — 4 operation(s) for portal sessions.
+- [Chargebee Price Variants API](https://apis.io/apis/chargebee/chargebee-price-variants-api/) — The Price Variants API from Chargebee — 3 operation(s) for price variants.
+- [Chargebee Pricing Page Sessions API](https://apis.io/apis/chargebee/chargebee-pricing-page-sessions-api/) — The Pricing Page Sessions API from Chargebee — 2 operation(s) for pricing page sessions.
+- [Chargebee Products API](https://apis.io/apis/chargebee/chargebee-products-api/) — The Products API from Chargebee — 5 operation(s) for products.
+- [Chargebee Promotional Credits API](https://apis.io/apis/chargebee/chargebee-promotional-credits-api/) — The Promotional Credits API from Chargebee — 5 operation(s) for promotional credits.
+- [Chargebee Promotional Grants API](https://apis.io/apis/chargebee/chargebee-promotional-grants-api/) — The Promotional Grants API from Chargebee — 1 operation(s) for promotional grants.
+- [Chargebee Purchases API](https://apis.io/apis/chargebee/chargebee-purchases-api/) — The Purchases API from Chargebee — 2 operation(s) for purchases.
+- [Chargebee Ramps API](https://apis.io/apis/chargebee/chargebee-ramps-api/) — The Ramps API from Chargebee — 4 operation(s) for ramps.
+- [Chargebee Recorded Purchases API](https://apis.io/apis/chargebee/chargebee-recorded-purchases-api/) — The Recorded Purchases API from Chargebee — 2 operation(s) for recorded purchases.
+- [Chargebee Resource Migrations API](https://apis.io/apis/chargebee/chargebee-resource-migrations-api/) — The Resource Migrations API from Chargebee — 1 operation(s) for resource migrations.
+- [Chargebee Rules API](https://apis.io/apis/chargebee/chargebee-rules-api/) — The Rules API from Chargebee — 1 operation(s) for rules.
+- [Chargebee Site Migration Details API](https://apis.io/apis/chargebee/chargebee-site-migration-details-api/) — The Site Migration Details API from Chargebee — 1 operation(s) for site migration details.
+- [Chargebee Subscription Settings API](https://apis.io/apis/chargebee/chargebee-subscription-settings-api/) — The Subscription Settings API from Chargebee — 1 operation(s) for subscription settings.
+- [Chargebee Third Party Configurations API](https://apis.io/apis/chargebee/chargebee-third-party-configurations-api/) — The Third Party Configurations API from Chargebee — 2 operation(s) for third party configurations.
+- [Chargebee Third Party Entity Mappings API](https://apis.io/apis/chargebee/chargebee-third-party-entity-mappings-api/) — The Third Party Entity Mappings API from Chargebee — 4 operation(s) for third party entity mappings.
+- [Chargebee Third Party Sync Details API](https://apis.io/apis/chargebee/chargebee-third-party-sync-details-api/) — The Third Party Sync Details API from Chargebee — 3 operation(s) for third party sync details.
+- [Chargebee Time Machines API](https://apis.io/apis/chargebee/chargebee-time-machines-api/) — The Time Machines API from Chargebee — 3 operation(s) for time machines.
+- [Chargebee Tp Site Users API](https://apis.io/apis/chargebee/chargebee-tp-site-users-api/) — The Tp Site Users API from Chargebee — 3 operation(s) for tp site users.
+- [Chargebee Transactions API](https://apis.io/apis/chargebee/chargebee-transactions-api/) — The Transactions API from Chargebee — 9 operation(s) for transactions.
+- [Chargebee Unbilled Charges API](https://apis.io/apis/chargebee/chargebee-unbilled-charges-api/) — The Unbilled Charges API from Chargebee — 5 operation(s) for unbilled charges.
+- [Chargebee Unbilled Charges Settings API](https://apis.io/apis/chargebee/chargebee-unbilled-charges-settings-api/) — The Unbilled Charges Settings API from Chargebee — 1 operation(s) for unbilled charges settings.
+- [Chargebee Usage Events API](https://apis.io/apis/chargebee/chargebee-usage-events-api/) — The Usage Events API from Chargebee — 1 operation(s) for usage events.
+- [Chargebee Usage Files API](https://apis.io/apis/chargebee/chargebee-usage-files-api/) — The Usage Files API from Chargebee — 2 operation(s) for usage files.
+- [Chargebee Usages API](https://apis.io/apis/chargebee/chargebee-usages-api/) — The Usages API from Chargebee — 2 operation(s) for usages.
+- [Chargebee Variants API](https://apis.io/apis/chargebee/chargebee-variants-api/) — The Variants API from Chargebee — 2 operation(s) for variants.
+- [Chargebee Vaulted Payment Methods API](https://apis.io/apis/chargebee/chargebee-vaulted-payment-methods-api/) — The Vaulted Payment Methods API from Chargebee — 1 operation(s) for vaulted payment methods.
+- [Chargebee Virtual Bank Accounts API](https://apis.io/apis/chargebee/chargebee-virtual-bank-accounts-api/) — The Virtual Bank Accounts API from Chargebee — 6 operation(s) for virtual bank accounts.
+- [Chargebee Webhook Endpoints API](https://apis.io/apis/chargebee/chargebee-webhook-endpoints-api/) — The Webhook Endpoints API from Chargebee — 3 operation(s) for webhook endpoints.
+- [Chargebee Collections Payment Promises API](https://apis.io/apis/chargebee/chargebee-collections-payment-promises-api/) — A collections payment promise represents a customer's commitment to pay a specific invoice by a promised date.
+- [Chargebee Custom Field Configs API](https://apis.io/apis/chargebee/chargebee-custom-field-configs-api/) — This resource represents the configuration for a specific [custom field](/docs/api/advanced-features#custom-fields).
+- [Chargebee Gateway Request Logs API](https://apis.io/apis/chargebee/chargebee-gateway-request-logs-api/) — A gateway request log is a record of a single request that Chargebee sent to a payment gateway, such as a payment, refund, or payment method verification…
+- [Chargebee Gateway Webhook Logs API](https://apis.io/apis/chargebee/chargebee-gateway-webhook-logs-api/) — A gateway webhook log is a record of a single webhook that a payment gateway sent to Chargebee, along with the response Chargebee returned to the gateway.
+- [Chargebee Invoice Retry Contexts API](https://apis.io/apis/chargebee/chargebee-invoice-retry-contexts-api/) — An invoice retry context is the [retry segment](/docs/api/retry_segments) and the retry settings locked on an invoice when its dunning started.
+- [Chargebee Organization Details API](https://apis.io/apis/chargebee/chargebee-organization-details-api/) — Operations on the `organization_details` resource.
+- [Chargebee Preferences API](https://apis.io/apis/chargebee/chargebee-preferences-api/) — The Preferences API is in **beta** .
+- [Chargebee Price Ramps API](https://apis.io/apis/chargebee/chargebee-price-ramps-api/) — Price ramp resource lets you define a stepped pricing schedule on an [item price](/docs/api/item_prices) in the Product Catalog.
+- [Chargebee Retry Segments API](https://apis.io/apis/chargebee/chargebee-retry-segments-api/) — A retry segment is a set of conditions together with the retry settings Chargebee uses for invoices that meet them.
+- [Chargebee Site Pc Meta Records API](https://apis.io/apis/chargebee/chargebee-site-pc-meta-records-api/) — Operations on the `site_pc_meta_records` resource.
+- [Chargebee Tokens API](https://apis.io/apis/chargebee/chargebee-tokens-api/) — Tokenization hides sensitive payment information into a unique token for a secure transaction.
+- [Chargebee Add Ons API](https://apis.io/apis/chargebee/chargebee-add-ons-api/) — The Add Ons API from Chargebee, for add ons.
 
 ### Published properties
 
@@ -136,6 +230,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Chargebee Agentic Access](https://apis.io/agentic-access/chargebee/chargebee-agentic-access/)
 
+#### JSON Schema (87)
+
+The data models the API reads and writes.
+
+- [Addon](https://apis.io/schemas/chargebee/chargebee-addon/)
+- [Address](https://apis.io/schemas/chargebee/chargebee-address/)
+- [Alert](https://apis.io/schemas/chargebee/chargebee-alert/)
+- [AlertStatus](https://apis.io/schemas/chargebee/chargebee-alert-status/)
+- [ApplyRule](https://apis.io/schemas/chargebee/chargebee-apply-rule/)
+- [AttachedItem](https://apis.io/schemas/chargebee/chargebee-attached-item/)
+- [Brand](https://apis.io/schemas/chargebee/chargebee-brand/)
+- [BusinessEntityTransfer](https://apis.io/schemas/chargebee/chargebee-business-entity-transfer/)
+- [BusinessRule](https://apis.io/schemas/chargebee/chargebee-business-rule/)
+- [BusinessRuleset](https://apis.io/schemas/chargebee/chargebee-business-ruleset/)
+- [BusinessRulesetRule](https://apis.io/schemas/chargebee/chargebee-business-ruleset-rule/)
+- [Card](https://apis.io/schemas/chargebee/chargebee-card/)
+- [Comment](https://apis.io/schemas/chargebee/chargebee-comment/)
+- [Configuration](https://apis.io/schemas/chargebee/chargebee-configuration/)
+- [Coupon](https://apis.io/schemas/chargebee/chargebee-coupon/)
+- [CouponCode](https://apis.io/schemas/chargebee/chargebee-coupon-code/)
+- [CouponSet](https://apis.io/schemas/chargebee/chargebee-coupon-set/)
+- [CreditNote](https://apis.io/schemas/chargebee/chargebee-credit-note/)
+- [CreditUnit](https://apis.io/schemas/chargebee/chargebee-credit-unit/)
+- [Currency](https://apis.io/schemas/chargebee/chargebee-currency/)
+- [Customer](https://apis.io/schemas/chargebee/chargebee-customer/)
+- [DifferentialPrice](https://apis.io/schemas/chargebee/chargebee-differential-price/)
+- [Dispute](https://apis.io/schemas/chargebee/chargebee-dispute/)
+- [Download](https://apis.io/schemas/chargebee/chargebee-download/)
+- [Einvoice](https://apis.io/schemas/chargebee/chargebee-einvoice/)
+- …and 62 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Chargebee Context](https://apis.io/jsonld/chargebee/chargebee-context/)
+
 #### Collections (9)
 
 Postman and Open Collection request collections.
@@ -150,11 +281,43 @@ Postman and Open Collection request collections.
 - [Chargebee API v2 Customers Quotes API](https://apis.io/collections/chargebee/open-chargebee-quotes-api/)
 - [Chargebee API v2 Customers Subscriptions API](https://apis.io/collections/chargebee/open-chargebee-subscriptions-api/)
 
-#### Governance rules (1)
+#### Overlays (91)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Chargebee Add Ons Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-add-ons-api-phrasing-overlay/)
+- [Chargebee Additional Billing Logiqs Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-additional-billing-logiqs-api-phrasing-overlay/)
+- [Chargebee Addresses Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-addresses-api-phrasing-overlay/)
+- [Chargebee Alerts Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-alerts-api-phrasing-overlay/)
+- [Chargebee Attached Items Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-attached-items-api-phrasing-overlay/)
+- [Chargebee Batch Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-batch-api-phrasing-overlay/)
+- [Chargebee Brand Configurations Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-brand-configurations-api-phrasing-overlay/)
+- [Chargebee Business Entities Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-business-entities-api-phrasing-overlay/)
+- [Chargebee Business Profiles Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-business-profiles-api-phrasing-overlay/)
+- [Chargebee Business Rules Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-business-rules-api-phrasing-overlay/)
+- [Chargebee Business Rulesets Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-business-rulesets-api-phrasing-overlay/)
+- [Chargebee Cards Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-cards-api-phrasing-overlay/)
+- [Chargebee Comments Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-comments-api-phrasing-overlay/)
+- [Chargebee Configurations Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-configurations-api-phrasing-overlay/)
+- [Chargebee Coupon Codes Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-coupon-codes-api-phrasing-overlay/)
+- [Chargebee Coupon Sets Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-coupon-sets-api-phrasing-overlay/)
+- [Chargebee Coupons Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-coupons-api-phrasing-overlay/)
+- [Chargebee Credit Notes Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-credit-notes-api-phrasing-overlay/)
+- [Chargebee Credit Units Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-credit-units-api-phrasing-overlay/)
+- [Chargebee Csv Tax Rules Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-csv-tax-rules-api-phrasing-overlay/)
+- [Chargebee Currencies Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-currencies-api-phrasing-overlay/)
+- [Chargebee Customers Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-customers-api-phrasing-overlay/)
+- [Chargebee Differential Prices Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-differential-prices-api-phrasing-overlay/)
+- [Chargebee Disputes Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-disputes-api-phrasing-overlay/)
+- [Chargebee Einvoices Api Phrasing Overlay](https://apis.io/overlays/chargebee/chargebee-einvoices-api-phrasing-overlay/)
+- …and 66 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Chargebee — asyncapi rules](https://apis.io/rules/chargebee/chargebee-asyncapi-spectral-rules/)
+- [Chargebee API Rules](https://apis.io/rules/chargebee/chargebee-rules/)
 
 #### Security (2)
 
@@ -162,6 +325,19 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Chargebee Authentication](https://apis.io/security/chargebee/chargebee-authentication/)
 - [Chargebee Domain Security](https://apis.io/security/chargebee/chargebee-domain-security/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Chargebee Plans Pricing](https://apis.io/plans/chargebee/chargebee-plans-pricing/)
+- [Chargebee Price Estimates](https://apis.io/plans/chargebee/chargebee-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Chargebee Finops](https://apis.io/finops/chargebee/chargebee-finops/)
 
 ## Where to find this API
 
@@ -175,6 +351,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://support.chargebee.com)
 - [Changelog](https://release-notes.chargebee.com/)
 - [Blog](https://www.chargebee.com/blog/feed/)
+- [Security](https://www.chargebee.com/security/)
 - [Terms of service](https://www.chargebee.com/company/terms/)
 - [Privacy policy](https://www.chargebee.com/privacy/)
 - [GitHub](https://github.com/chargebee)
@@ -182,31 +359,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 60.4** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 58.2 |
+| Contract quality | 65.2 |
 | Contract governance | 11.4 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 71.4 |
-| Access clarity | 38.2 |
+| Access clarity | 68.1 |
 
-**Agent readiness 50.0** — agent-ready (gated down from agent-native)
+**Agent readiness 53.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | verified |
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -218,8 +395,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.4** — Payments
+**Regulatory alignment 16.1** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chargebee/](https://apis.io/providers/chargebee/).
 
