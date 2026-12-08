@@ -175,7 +175,7 @@ Everything profiled for Chargebee is published on APIs.io rather than in this re
 - [Chargebee Retry Segments API](https://apis.io/apis/chargebee/chargebee-retry-segments-api/) — A retry segment is a set of conditions together with the retry settings Chargebee uses for invoices that meet them.
 - [Chargebee Site Pc Meta Records API](https://apis.io/apis/chargebee/chargebee-site-pc-meta-records-api/) — Operations on the `site_pc_meta_records` resource.
 - [Chargebee Tokens API](https://apis.io/apis/chargebee/chargebee-tokens-api/) — Tokenization hides sensitive payment information into a unique token for a secure transaction.
-- [Chargebee Add Ons API](https://apis.io/apis/chargebee/chargebee-add-ons-api/) — The Add Ons API from Chargebee, for add ons.
+- [Chargebee Add Ons API](https://apis.io/apis/chargebee/chargebee-add-ons-api/) — The Add Ons API from Chargebee — 5 operation(s) for add ons.
 
 ### Published properties
 
@@ -230,7 +230,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Chargebee Agentic Access](https://apis.io/agentic-access/chargebee/chargebee-agentic-access/)
 
-#### JSON Schema (87)
+#### JSON Schema (88)
 
 The data models the API reads and writes.
 
@@ -259,7 +259,7 @@ The data models the API reads and writes.
 - [Dispute](https://apis.io/schemas/chargebee/chargebee-dispute/)
 - [Download](https://apis.io/schemas/chargebee/chargebee-download/)
 - [Einvoice](https://apis.io/schemas/chargebee/chargebee-einvoice/)
-- …and 62 more published on APIs.io
+- …and 63 more published on APIs.io
 
 #### JSON-LD (1)
 
